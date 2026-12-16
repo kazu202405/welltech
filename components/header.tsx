@@ -6,6 +6,7 @@ import Image from "next/image";
 import { Menu, X } from "lucide-react";
 
 const navItems = [
+  { label: "ホーム", href: "/" },
   { label: "会社概要", href: "/company" },
   { label: "施工実績", href: "/works" },
   { label: "パートナー・対応エリア", href: "/area" },
@@ -100,11 +101,11 @@ export function Header() {
           </a>
 
           {/* デスクトップナビ */}
-          <nav aria-label="メインナビゲーション" className="hidden lg:flex items-center gap-1">
+          <nav aria-label="メインナビゲーション" className="hidden xl:flex items-center gap-1">
             {navItems.map((item) => {
               const isHash = item.href.startsWith("#");
               const isActive = isHash && activeSection === item.href.replace("#", "");
-              const className = `text-[13px] font-medium px-3.5 py-2 rounded-md transition-all duration-300 ${
+              const className = `whitespace-nowrap text-[13px] font-medium px-3.5 py-2 rounded-md transition-all duration-300 ${
                 solid
                   ? isActive
                     ? "text-[var(--wt-primary)]"
@@ -129,7 +130,7 @@ export function Header() {
             })}
             <a
               href="/area#registration"
-              className="ml-4 bg-[var(--wt-primary)] hover:bg-[var(--wt-primary-dark)] text-white text-[13px] font-semibold px-5 py-2.5 rounded-md transition-all duration-300"
+              className="ml-4 whitespace-nowrap bg-[var(--wt-primary)] hover:bg-[var(--wt-primary-dark)] text-white text-[13px] font-semibold px-5 py-2.5 rounded-md transition-all duration-300"
             >
               パートナー登録
             </a>
@@ -138,7 +139,7 @@ export function Header() {
           {/* モバイルメニューボタン */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className={`lg:hidden p-2 rounded-md transition-colors ${
+            className={`xl:hidden p-2 rounded-md transition-colors ${
               solid ? "text-[var(--wt-dark)]" : "text-white"
             }`}
             aria-label="メニュー"
@@ -150,7 +151,7 @@ export function Header() {
 
       {/* モバイルメニュー */}
       <div
-        className={`lg:hidden transition-all duration-300 overflow-hidden ${
+        className={`xl:hidden transition-all duration-300 overflow-hidden ${
           isOpen ? "max-h-[80vh] opacity-100" : "max-h-0 opacity-0"
         }`}
       >

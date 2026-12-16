@@ -35,7 +35,7 @@ export function SubPageHero({
             {title}
           </h1>
           {description && (
-            <p className="text-lg sm:text-xl text-white/60 max-w-2xl mx-auto leading-relaxed">
+            <p className="text-lg sm:text-xl text-white/60 max-w-2xl mx-auto leading-relaxed whitespace-pre-line">
               {description}
             </p>
           )}

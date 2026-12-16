@@ -323,8 +323,8 @@ export function AirconLp({ lineUrl }: { lineUrl: string }) {
       {/* ── ご利用の流れ（ビジュアル版） ── */}
       <VisualFlowSection />
 
-      {/* ── お客様の声 ── */}
-      <ReviewsSection />
+      {/* ── お客様の声 ──（2026-12-16 本物の声を準備中のため一時的に非表示。戻すときは下の1行のコメントを外す） */}
+      {/* <ReviewsSection /> */}
 
       {/* ── メーカーラインナップ ── */}
       <ManufacturersSection />

@@ -19,7 +19,7 @@ export default function WorksPage() {
       <SubPageHero
         title="施工実績"
         label="Works"
-        description="官公庁の工事から、民間の工場・店舗・ホテルまで。直近の施工実績をご紹介します。"
+        description={"官公庁の工事から、民間の工場・店舗・ホテルまで。\n直近の施工実績をご紹介します。"}
         breadcrumbItems={[
           { label: "ホーム", href: "/" },
           { label: "施工実績" },
