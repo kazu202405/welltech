@@ -22,13 +22,13 @@ const companyInfo = [
   { label: "メールアドレス", value: "info@well-tech.top" },
   { label: "設立", value: "2018年（平成30年）5月" },
   { label: "資本金", value: "500万円" },
-  { label: "従業員数", value: "●名（2026年3月現在）" },
+  // { label: "従業員数", value: "●名（2026年3月現在）" },
   {
     label: "事業内容",
     value:
       "建築一式工事\n電気工事\n管工事（給排水・空調設備）\n内装仕上工事\n給湯器設置・交換（エコキュート等）\n太陽光パネル設置工事\nLED照明工事\n産業廃棄物収集運搬",
   },
-  { label: "営業時間", value: "7:30 〜 17:00（土日祝休み）" },
+  // { label: "営業時間", value: "7:30 〜 17:00（土日祝休み）" },
   {
     label: "対応エリア",
     value: "全国（北海道〜沖縄）",
@@ -108,7 +108,7 @@ export default function CompanyPage() {
               <h2 className="text-2xl font-bold text-[var(--wt-dark)] mb-2">基本情報</h2>
               <div className="w-12 h-0.5 bg-[var(--wt-primary)] mb-8" />
               <div className="overflow-x-auto">
-                <table className="w-full text-left border-collapse">
+                <table className="w-full text-left border-collapse bg-white">
                   <tbody>
                     {companyInfo.map((item, i) => (
                       <tr
