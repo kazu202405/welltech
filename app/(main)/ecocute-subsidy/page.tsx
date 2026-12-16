@@ -490,7 +490,7 @@ export default function EcocuteSubsidyPage() {
                       <div className="mt-4 p-4 rounded-xl bg-[var(--wt-bg)] border border-[rgba(0,133,74,0.08)]">
                         <p className="text-sm text-[var(--wt-dark)]">
                           <strong>株式会社ウェルテック</strong>は給湯器設置・交換工事を手がけており、
-                          エコキュート工事の<a href="/#registration" className="text-[var(--wt-primary)] font-semibold hover:underline">協力会社も募集</a>しています。
+                          エコキュート工事の<a href="/area#registration" className="text-[var(--wt-primary)] font-semibold hover:underline">協力会社も募集</a>しています。
                           施工のご相談もお気軽にどうぞ。
                         </p>
                       </div>
@@ -815,7 +815,7 @@ export default function EcocuteSubsidyPage() {
                 <h3 className="text-lg font-bold text-white mb-2">エコキュート工事の案件をお探しの方</h3>
                 <p className="text-white/50 text-sm mb-6">全国でエコキュート設置・交換の協力会社を募集中。安定した案件をご紹介します。</p>
                 <a
-                  href="/#registration"
+                  href="/area#registration"
                   className="inline-flex items-center justify-center gap-2 bg-[var(--wt-primary)] hover:bg-[var(--wt-primary-dark)] text-white font-semibold px-6 py-3 rounded-lg text-sm transition-all w-full sm:w-auto"
                 >
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M15 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm-9-2V7H4v3H1v2h3v3h2v-3h3v-2H6zm9 4c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
