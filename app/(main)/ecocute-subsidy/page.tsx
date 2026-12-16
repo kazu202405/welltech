@@ -4,6 +4,9 @@ import { SubPageHero } from "@/components/ui/sub-page-hero";
 import { RevealWrapper } from "@/components/ui/reveal-wrapper";
 import { EcocuteFaq } from "@/components/sections/ecocute-faq";
 import { EligibilityCheck } from "@/components/sections/ecocute-eligibility-check";
+import equipmentPhoto from "@/public/photo/ecocute/equipment.webp";
+import estimatePhoto from "@/public/photo/ecocute/estimate.webp";
+import homePhoto from "@/public/photo/ecocute/home.webp";
 
 export const metadata: Metadata = {
   title: "エコキュート補助金ガイド2026 | 給湯省エネ事業をわかりやすく解説",
@@ -88,18 +91,18 @@ export default function EcocuteSubsidyPage() {
               </h2>
             </div>
 
-            {/* プロダクトイラスト */}
-            <div data-reveal className="mb-8 flex justify-center">
-              <div className="relative w-full max-w-md">
-                <Image
-                  src="/photo/ecocute/product.svg"
-                  alt="エコキュートの仕組み - 貯湯タンクユニットとヒートポンプユニット"
-                  width={400}
-                  height={320}
-                  className="w-full h-auto rounded-2xl"
-                />
-              </div>
-            </div>
+            <figure data-reveal className="mb-8 mx-auto w-full max-w-md">
+              <Image
+                src={equipmentPhoto}
+                alt="住宅の外壁沿いに設置されたエコキュート"
+                sizes="(min-width: 30rem) 28rem, calc(100vw - 2rem)"
+                placeholder="blur"
+                className="w-full h-auto rounded-2xl"
+              />
+              <figcaption className="mt-2 text-center text-xs leading-relaxed text-[var(--wt-gray)]">
+                左は貯湯タンク、右はヒートポンプ（設置イメージ）
+              </figcaption>
+            </figure>
 
             <div className="prose prose-lg max-w-none text-[var(--wt-gray)] leading-relaxed">
               <p data-reveal>
@@ -341,17 +344,14 @@ export default function EcocuteSubsidyPage() {
               </p>
             </div>
 
-            {/* ビフォーアフター比較イラスト */}
-            <div data-reveal className="mb-10 flex justify-center">
-              <div className="relative w-full max-w-md">
-                <Image
-                  src="/photo/ecocute/cost-compare.svg"
-                  alt="従来の給湯器とエコキュートの光熱費比較 - 年間約3〜5万円おトク"
-                  width={400}
-                  height={240}
-                  className="w-full h-auto rounded-2xl"
-                />
-              </div>
+            <div data-reveal className="mb-10 mx-auto w-full max-w-md">
+              <Image
+                src={estimatePhoto}
+                alt=""
+                sizes="(min-width: 30rem) 28rem, calc(100vw - 2rem)"
+                placeholder="blur"
+                className="w-full h-auto rounded-2xl"
+              />
             </div>
 
             <div data-reveal className="rounded-2xl bg-[var(--wt-bg)] border border-[rgba(0,133,74,0.08)] p-6 sm:p-8">
@@ -716,17 +716,18 @@ export default function EcocuteSubsidyPage() {
         {/* エコキュートのある暮らしイメージ */}
         <section className="relative py-12 md:py-16 bg-[var(--wt-bg)] overflow-hidden">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div data-reveal className="flex justify-center">
-              <div className="relative w-full max-w-lg">
-                <Image
-                  src="/photo/ecocute/comfort.svg"
-                  alt="太陽光パネルとエコキュートのある快適な住まいのイメージ"
-                  width={400}
-                  height={280}
-                  className="w-full h-auto rounded-2xl"
-                />
-              </div>
-            </div>
+            <figure data-reveal className="mx-auto w-full max-w-lg">
+              <Image
+                src={homePhoto}
+                alt="屋根に太陽光パネルを載せ、外壁沿いにエコキュートを設置した戸建て住宅"
+                sizes="(min-width: 34rem) 32rem, calc(100vw - 2rem)"
+                placeholder="blur"
+                className="w-full h-auto rounded-2xl"
+              />
+              <figcaption className="mt-2 text-center text-xs text-[var(--wt-gray)]">
+                太陽光パネルとエコキュートの設置イメージ
+              </figcaption>
+            </figure>
           </div>
         </section>
 
