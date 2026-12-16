@@ -103,32 +103,28 @@ export default function CompanyPage() {
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             {/* 基本情報 */}
             <div data-reveal className="mb-20">
-              <h2 id="company-info-heading" className="text-2xl font-bold text-[var(--wt-dark)] mb-2">基本情報</h2>
-              <div className="w-12 h-0.5 bg-[var(--wt-primary)] mb-8" />
-              <div className="overflow-hidden rounded-xl border border-[var(--wt-primary)]/15 bg-white shadow-sm">
-                <table aria-labelledby="company-info-heading" className="w-full table-fixed border-collapse text-left">
-                  <tbody className="divide-y divide-[var(--wt-primary)]/10">
-                    {companyInfo.map((item) => {
-                      const isTradeName = item.label === "商号";
-
-                      return (
-                        <tr key={item.label} className={isTradeName ? "bg-[var(--wt-primary)]/5" : undefined}>
-                          <th scope="row" className="w-28 px-3 py-4 align-baseline text-xs font-semibold text-[var(--wt-gray)] sm:w-44 sm:px-6 sm:py-5 sm:text-sm">
-                            {item.label}
-                          </th>
-                          <td
-                            className={`wrap-anywhere whitespace-pre-line px-3 py-4 align-baseline leading-relaxed text-[var(--wt-dark)] sm:px-6 sm:py-5 ${
-                              isTradeName ? "text-base font-bold sm:text-xl" : "text-sm sm:text-base"
-                            }`}
-                          >
-                            {item.value}
-                          </td>
-                        </tr>
-                      );
-                    })}
-                  </tbody>
-                </table>
-              </div>
+              <h2 id="company-info-heading" className="mb-5 text-2xl font-bold text-[var(--wt-dark)]">基本情報</h2>
+              <table
+                aria-labelledby="company-info-heading"
+                className="w-full table-fixed border-collapse border-b border-black/20 border-t-2 border-t-[var(--wt-dark)] bg-white text-left"
+              >
+                <tbody className="divide-y divide-black/10">
+                  {companyInfo.map((item) => (
+                    <tr key={item.label}>
+                      <th scope="row" className="w-28 py-3.5 pr-3 align-baseline text-xs font-semibold text-[var(--wt-gray)] sm:w-44 sm:py-4 sm:pr-6 sm:text-sm">
+                        {item.label}
+                      </th>
+                      <td
+                        className={`wrap-anywhere whitespace-pre-line py-3.5 align-baseline leading-relaxed text-[var(--wt-dark)] sm:py-4 ${
+                          item.label === "商号" ? "text-base font-bold sm:text-lg" : "text-sm sm:text-base"
+                        }`}
+                      >
+                        {item.value}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
               <a
                 href="/works"
                 className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[var(--wt-primary)] hover:text-[var(--wt-primary-dark)] border-b border-[var(--wt-primary)]/30 pb-0.5"
