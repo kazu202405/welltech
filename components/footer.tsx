@@ -88,6 +88,7 @@ export function Footer() {
             </h4>
             <ul className="space-y-2.5 text-sm text-white/35">
               <li><a href="/company" className="hover:text-white/60 transition-colors">会社概要</a></li>
+              <li><a href="/works" className="hover:text-white/60 transition-colors">施工実績</a></li>
               <li><a href="/aircon" className="hover:text-white/60 transition-colors">エアコン販売</a></li>
               <li><a href="/ecocute-subsidy" className="hover:text-white/60 transition-colors">エコキュート補助金</a></li>
               <li><a href="/welldy" className="hover:text-white/60 transition-colors">資材販売 ウェルディ</a></li>

@@ -2,21 +2,15 @@
 
 import { useRef, useEffect, useCallback } from "react";
 import { motion, useInView } from "framer-motion";
+import { works as worksData, workCover } from "@/lib/works";
 
-const works = [
-  { src: "/photo/S__49889490_0.jpg", title: "通信設備施設", category: "電気工事", featured: true },
-  { src: "/photo/S__49889550_0.jpg", title: "太陽光パネル設置", category: "電気工事" },
-  { src: "/photo/S__49889495_0.jpg", title: "ホテル照明設備工事", category: "建築工事" },
-  { src: "/photo/S__49889470_0.jpg", title: "空調設備設置工事", category: "空調設備", featured: true },
-  { src: "/photo/S__49889457_0.jpg", title: "倉庫電気工事", category: "電気工事" },
-  { src: "/photo/S__49889465_0.jpg", title: "鉄骨溶接工事", category: "建築工事" },
-  { src: "/photo/S__49889480_0.jpg", title: "LED照明工事", category: "電気工事", featured: true },
-  { src: "/photo/S__49889485_0.jpg", title: "天井埋込エアコン設置", category: "空調設備" },
-  { src: "/photo/S__49889515_0.jpg", title: "制御盤配線工事", category: "電気工事" },
-  { src: "/photo/S__49889545_0.jpg", title: "分電盤設備工事", category: "電気工事" },
-  { src: "/photo/S__49889505_0.jpg", title: "住宅電気設備工事", category: "電気工事", featured: true },
-  { src: "/photo/S__49889560_0.jpg", title: "屋上防水工事", category: "建築工事" },
-];
+/* トップでは各実績の代表写真を流す（正本は lib/works.ts） */
+const works = worksData.map((w, i) => ({
+  src: workCover(w),
+  title: w.title,
+  category: w.category,
+  featured: i % 3 === 0,
+}));
 
 /* 無限ループ用に複製 */
 const loopedWorks = [...works, ...works, ...works];
@@ -109,6 +103,13 @@ export function Works() {
             transition={{ duration: 0.7, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
           >
             公共建築から民間工事まで、全国各地で多様な施工実績があります。
+            <a
+              href="/works"
+              className="mt-5 flex w-fit items-center gap-2 text-white/80 hover:text-white text-sm font-semibold border-b border-[var(--wt-primary-light)] pb-1 transition-colors"
+            >
+              施工実績をすべて見る
+              <span aria-hidden="true">→</span>
+            </a>
           </motion.p>
         </div>
       </div>

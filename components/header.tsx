@@ -7,6 +7,7 @@ import { Menu, X } from "lucide-react";
 
 const navItems = [
   { label: "会社概要", href: "/company" },
+  { label: "施工実績", href: "/works" },
   { label: "パートナー・対応エリア", href: "/area" },
   { label: "エアコン販売", href: "/aircon" },
   { label: "エコキュート補助金", href: "/ecocute-subsidy" },

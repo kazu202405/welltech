@@ -35,7 +35,8 @@ const companyInfo = [
   },
   {
     label: "主要取引先",
-    value: "官公庁・地方自治体\n●●株式会社\n●●株式会社",
+    value:
+      "国土交通省、法務省、防衛省、その他官公庁\nシャープワンストップサービス（株）、（株）工事センター、（株）はなまる、（株）ライフワン\nパワーコントロールテクニック（株）",
   },
 ];
 
@@ -127,6 +128,12 @@ export default function CompanyPage() {
                   </tbody>
                 </table>
               </div>
+              <a
+                href="/works"
+                className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[var(--wt-primary)] hover:text-[var(--wt-primary-dark)] border-b border-[var(--wt-primary)]/30 pb-0.5"
+              >
+                施工実績を見る <span aria-hidden="true">→</span>
+              </a>
             </div>
 
             {/* 許認可 */}
