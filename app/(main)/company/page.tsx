@@ -100,31 +100,32 @@ export default function CompanyPage() {
           <div className="orb orb-green absolute -top-16 right-[8%] w-[280px] h-[280px] md:w-[360px] md:h-[360px]" aria-hidden="true" />
           <div className="orb orb-accent absolute bottom-[-40px] left-[-60px] w-[200px] h-[200px]" aria-hidden="true" />
           <div className="absolute top-0 right-0 w-[200px] h-[200px] md:w-[280px] md:h-[280px] dot-grid opacity-40" aria-hidden="true" />
-          <div className="watermark-bold absolute top-6 -left-4 lg:left-0 font-mono z-0" aria-hidden="true">COMPANY</div>
-
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             {/* 基本情報 */}
             <div data-reveal className="mb-20">
-              <h2 className="text-2xl font-bold text-[var(--wt-dark)] mb-2">基本情報</h2>
+              <h2 id="company-info-heading" className="text-2xl font-bold text-[var(--wt-dark)] mb-2">基本情報</h2>
               <div className="w-12 h-0.5 bg-[var(--wt-primary)] mb-8" />
-              <div className="overflow-x-auto">
-                <table className="w-full text-left border-collapse bg-white">
-                  <tbody>
-                    {companyInfo.map((item, i) => (
-                      <tr
-                        key={item.label}
-                        className={`border-b border-[var(--wt-primary)]/10 ${
-                          i % 2 === 1 ? "bg-[var(--wt-bg)]" : ""
-                        }`}
-                      >
-                        <th className="py-4 px-3 sm:px-4 w-[120px] sm:w-[200px] bg-[var(--wt-bg)] font-semibold text-xs sm:text-sm text-[var(--wt-dark)] align-top">
-                          {item.label}
-                        </th>
-                        <td className="py-4 px-3 sm:px-4 text-xs sm:text-sm text-[var(--wt-gray)] whitespace-pre-line leading-relaxed">
-                          {item.value}
-                        </td>
-                      </tr>
-                    ))}
+              <div className="overflow-hidden rounded-xl border border-[var(--wt-primary)]/15 bg-white shadow-sm">
+                <table aria-labelledby="company-info-heading" className="w-full table-fixed border-collapse text-left">
+                  <tbody className="divide-y divide-[var(--wt-primary)]/10">
+                    {companyInfo.map((item) => {
+                      const isTradeName = item.label === "商号";
+
+                      return (
+                        <tr key={item.label} className={isTradeName ? "bg-[var(--wt-primary)]/5" : undefined}>
+                          <th scope="row" className="w-28 px-3 py-4 align-baseline text-xs font-semibold text-[var(--wt-gray)] sm:w-44 sm:px-6 sm:py-5 sm:text-sm">
+                            {item.label}
+                          </th>
+                          <td
+                            className={`wrap-anywhere whitespace-pre-line px-3 py-4 align-baseline leading-relaxed text-[var(--wt-dark)] sm:px-6 sm:py-5 ${
+                              isTradeName ? "text-base font-bold sm:text-xl" : "text-sm sm:text-base"
+                            }`}
+                          >
+                            {item.value}
+                          </td>
+                        </tr>
+                      );
+                    })}
                   </tbody>
                 </table>
               </div>
